@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanya Jawab AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>❓ Tanya Jawab AI</h1>
+        <p>Masukkan sebuah paragraf dan ajukan pertanyaan tentangnya (dalam Bahasa Inggris).</p>
+        
+        <label for="input-konteks">Paragraf (Konteks):</label>
+        <textarea id="input-konteks" rows="8" placeholder="Contoh: The Apollo 11 mission was the first to land humans on the Moon. Neil Armstrong was the first man to step on the lunar surface."></textarea>
+        
+        <label for="input-pertanyaan">Pertanyaan Anda:</label>
+        <input type="text" id="input-pertanyaan" placeholder="Contoh: Who was the first person on the Moon?">
+        
+        <button id="tombol-cari-jawaban">Cari Jawaban</button>
+        
+        <div id="hasil-jawaban">
+            <p>Jawaban akan muncul di sini.</p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/qna"></script>
+    <script src="script.js"></script>
+</body>
+</html>

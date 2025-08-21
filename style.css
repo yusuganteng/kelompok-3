@@ -1,0 +1,25 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5; color: #333; display: flex;
+    justify-content: center; align-items: center; min-height: 100vh; margin: 0; padding: 20px;
+}
+.container {
+    background-color: white; padding: 30px 40px; border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1); text-align: left;
+    max-width: 600px; width: 100%;
+}
+h1, p { text-align: center; }
+label { font-weight: bold; margin-bottom: 5px; display: block; }
+textarea, input[type="text"] {
+    width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #ddd;
+    margin-bottom: 15px; font-size: 1em; box-sizing: border-box;
+}
+button {
+    background-color: #1a73e8; color: white; border: none; padding: 12px 20px;
+    border-radius: 8px; font-size: 1em; cursor: pointer; display: block;
+    width: 100%; margin-bottom: 20px;
+}
+#hasil-jawaban {
+    text-align: center; font-size: 1.1em;
+    background-color: #e8f0fe; padding: 15px; border-radius: 8px;
+}
